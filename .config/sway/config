@@ -34,7 +34,7 @@ layer_effects "waybar" {
 
 ### Output configuration swaymsg -t get_outputs
 output HDMI-A-1 resolution 1920x1080 position 0,0
-output * bg ~/Pictures/wave.jpg fill
+output * bg ~/Pictures/pinkpanda.png fill
 ### Input configuration swaymsg -t get_inputs
 input "type:keyboard" {
     xkb_layout pl,ru
@@ -175,6 +175,7 @@ assign [class="discord"] workspace 5
 ### Autostart
 # Screensharing setup line
 exec dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=sway
+exec dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=sway SWAYSOCK DBUS_SESSION_BUS_ADDRESS
 exec mako
 exec waybar
 exec swayidle -C ~/.config/swayidle/config
