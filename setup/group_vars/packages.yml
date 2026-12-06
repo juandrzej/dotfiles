@@ -83,6 +83,8 @@ specific_packages:
     # for dark qt themes
     - qt5ct
     - qt6ct
+    # for vpn
+    - gnome-keyring
 
   RedHat:
     - vim-enhanced
